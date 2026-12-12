@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <!-- Main gradient background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e27"/>
+      <stop offset="50%" stop-color="#1a1f3a"/>
+      <stop offset="100%" stop-color="#0d1225"/>
+    </linearGradient>
+
+    <!-- Accent gradient for text -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="50%" stop-color="#7b2ff7"/>
+      <stop offset="100%" stop-color="#ff2d95"/>
+    </linearGradient>
+
+    <!-- Neon glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e2a4a" stroke-width="0.5" opacity="0.4"/>
+    </pattern>
+
+    <!-- Radial glow -->
+    <radialGradient id="radialGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7b2ff7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#7b2ff7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <!-- Radial glow effects -->
+  <ellipse cx="200" cy="150" rx="300" ry="200" fill="url(#radialGlow)"/>
+  <ellipse cx="1000" cy="100" rx="250" ry="180" fill="url(#radialGlow)" opacity="0.5"/>
+
+  <!-- Decorative lines -->
+  <line x1="0" y1="40" x2="1200" y2="40" stroke="#00d4ff" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="260" x2="1200" y2="260" stroke="#ff2d95" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Corner accents -->
+  <rect x="0" y="0" width="4" height="60" fill="url(#accentGrad)" opacity="0.8"/>
+  <rect x="0" y="0" width="60" height="4" fill="url(#accentGrad)" opacity="0.8"/>
+  <rect x="1196" y="240" width="4" height="60" fill="url(#accentGrad)" opacity="0.8"/>
+  <rect x="1140" y="296" width="60" height="4" fill="url(#accentGrad)" opacity="0.8"/>
+
+  <!-- Floating orbs / particles -->
+  <circle cx="180" cy="80" r="2" fill="#00d4ff" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;0.1;0.6" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="950" cy="220" r="1.5" fill="#ff2d95" opacity="0.4">
+    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="60" r="2.5" fill="#7b2ff7" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;0.1;0.5" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="240" r="1.5" fill="#00d4ff" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0.05;0.3" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Neural network decorative nodes -->
+  <!-- Left side nodes -->
+  <circle cx="80" cy="120" r="3" fill="#00d4ff" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="120" cy="180" r="2" fill="#7b2ff7" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="60" cy="200" r="2" fill="#ff2d95" opacity="0.25" filter="url(#glow)"/>
+  <line x1="80" y1="120" x2="120" y2="180" stroke="#00d4ff" stroke-width="0.5" opacity="0.15"/>
+  <line x1="120" y1="180" x2="60" y2="200" stroke="#7b2ff7" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Right side nodes -->
+  <circle cx="1120" cy="130" r="3" fill="#ff2d95" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="1080" cy="190" r="2" fill="#00d4ff" opacity="0.25" filter="url(#glow)"/>
+  <circle cx="1140" cy="200" r="2" fill="#7b2ff7" opacity="0.3" filter="url(#glow)"/>
+  <line x1="1120" y1="130" x2="1080" y2="190" stroke="#ff2d95" stroke-width="0.5" opacity="0.15"/>
+  <line x1="1080" y1="190" x2="1140" y2="200" stroke="#00d4ff" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Main title -->
+  <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" fill="url(#accentGrad)" filter="url(#softGlow)" letter-spacing="4">
+    AI Skills
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="200" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="300" fill="#a0b4d0" letter-spacing="8" opacity="0.9">
+    By AXION Neuralis
+  </text>
+
+  <!-- Decorative line under subtitle -->
+  <line x1="480" y1="220" x2="720" y2="220" stroke="url(#accentGrad)" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="480" cy="220" r="2" fill="#00d4ff" opacity="0.6"/>
+  <circle cx="720" cy="220" r="2" fill="#ff2d95" opacity="0.6"/>
+
+  <!-- Top and bottom border accents -->
+  <rect x="0" y="0" width="1200" height="2" fill="url(#accentGrad)" opacity="0.6"/>
+  <rect x="0" y="298" width="1200" height="2" fill="url(#accentGrad)" opacity="0.6"/>
+</svg>
