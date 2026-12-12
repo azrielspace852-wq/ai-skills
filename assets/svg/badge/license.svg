@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="20" viewBox="0 0 140 20">
-  <!-- Background -->
-  <rect width="140" height="20" rx="3" fill="#2d333b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="18" viewBox="0 0 112 18">
+  <rect width="112" height="18" rx="3" fill="#3a3f46"/>
 
-  <!-- Label -->
-  <text x="8" y="14" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="600" fill="#adbac7" letter-spacing="0.5">
+  <text x="7" y="12.5" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#b6bbc2" letter-spacing="0.4">
     LICENSE
   </text>
 
-  <!-- Divider -->
-  <line x1="58" y1="4" x2="58" y2="16" stroke="#444c56" stroke-width="0.8"/>
+  <line x1="50" y1="4" x2="50" y2="14" stroke="#555b62" stroke-width="0.7"/>
 
-  <!-- License text -->
-  <text x="66" y="14" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#768390">
-    CC BY-SA 4.0
+  <text x="58" y="12.5" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#d0d5db">
+    Creative Commons
   </text>
 </svg>
