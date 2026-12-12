@@ -1,3 +1,5 @@
+![Stars](https://img.shields.io/github/stars/azrielspace852-wq/ai-skills?style=social)
+
 <div align="center">
  <img src="assets/svg/banner/banner.svg">
 </div>
