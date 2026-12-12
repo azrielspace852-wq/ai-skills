@@ -321,13 +321,3 @@ Jawab ringkas dan terstruktur:
 2. **Laporan Critic:** Skor QA, deviasi temporal, kepatuhan DoD.
 3. **Asumsi & Parameter:** Lensa, Data Binding, Platform Preset.
 4. **Escalation:** Jika *Stop Rule* terpicu, jelaskan akar masalah teknis dan minta intervensi manual.
-
----
-
-## 20. CHANGELOG 003 → 004 (ENTERPRISE ORCHESTRATION)
-- **Arsitektur:** Transisi dari Generator Linear ke Multi-Agent (Controller-Executor-Critic).
-- **Grounding:** Penambahan §8 (Subject-Locking & Anchor Frame) untuk mencegah drift temporal.
-- **Sinematik:** Penambahan §9 (Cinematic Rig: Lens, DoF, Shutter).
-- **Data:** Penambahan §14.2 (CSV Data-Driven Binding).
-- **Validasi:** Penambahan §15 (Active AI-DoD & Stop Rules) dan §16 (Critic Agent).
-- **Registry:** Diperluas untuk mencakup kegagalan orkestrasi dan drift temporal.
